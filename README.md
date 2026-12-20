@@ -5,9 +5,9 @@
 ---
 
 ## 🧑‍💻 About Me  
-- 🌱 Currently exploring **AI, Web3, and full-stack development**  
-- 🎯 Goal: Build tools that solve real problems & inspire innovation  
-- 💡 I love **clean code, open-source, and creative problem solving**  
+- Currently exploring **AI, Web3, and full-stack development**  
+- Goal: Build tools that solve real problems & inspire innovation  
+- I love **clean code, open-source, and creative problem solving**  
 
 ---
 
@@ -15,10 +15,3 @@
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,express,mongodb,postgres,html,css,tailwind,git,docker,linux" />
 </p>
-
-
-
-## ✨ Fun Section  
-```bash
-> npx tejas
-👤 Developer | 🚀 Builder | 🎨 Creator
